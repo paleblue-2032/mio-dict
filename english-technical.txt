@@ -1,6 +1,7 @@
 # 英単語のうち、一般の英語辞書に無い技術用語・サービス名。1 行 1 語。
 actions
 after
+amazon
 angular
 ansible
 anthropic
@@ -52,6 +53,7 @@ envoy
 esbuild
 especially
 exactly
+facebook
 fastapi
 figma
 finally
@@ -66,6 +68,7 @@ gitlab
 gmail
 godot
 golang
+google
 gpu
 grafana
 graphql
@@ -88,6 +91,7 @@ ini
 init
 inline
 input
+instagram
 into
 ip
 istio
@@ -226,6 +230,7 @@ training
 trait
 trello
 tsv
+twitter
 typescript
 udp
 ui
