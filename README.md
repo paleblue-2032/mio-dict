@@ -38,6 +38,10 @@ Mozc OSS 辞書と SudachiDict で足りない部分だけを持つ。
 足したら必ず `cargo test --workspace` と `python tools/check-sentences.py`
 を回す。後者はよく使う 104 文を通しで変換して、崩れたものだけを出す。
 
+内容まで点検するときは `python tools/check-dictionary.py` を使う。表記が Mozc に
+ある語の読みが Mozc と一致するか、分野と重複が正しいかを見る。Mozc の OSS 辞書が
+`/nix/store/*-source/src/data/dictionary_oss` に無い場合は読みの確認を飛ばす。
+
 ## 形式
 
 `*.tsv` はタブ区切りで、列は次の順。
