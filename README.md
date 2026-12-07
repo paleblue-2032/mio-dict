@@ -63,6 +63,7 @@ Mozc OSS 辞書と SudachiDict で足りない部分だけを持つ。
 作成した。
 
 - ネットミームの語は一般的な用法に基づく。文章は転載していない。
+- 理系語の読みは Mozc OSS 辞書（BSD-3-Clause、IPADIC/ICOT の条項）で確認した。
 - `emoji.tsv` は [gemoji](https://github.com/github/gemoji)（MIT）から生成した。
 
 ## Mio との関係
